@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>News Analyser</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loginPage" class="login-page">
+        <div class="login-container">
+            <h2>Welcome to News Analyser</h2>
+            <form onsubmit="loginUser(event)">
+                <input type="text" id="username" placeholder="Username" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+    <div id="mainWebsite" style="display:none;">
+        <header class="main-header">
+            <div class="logo">NEWS ANALYSER</div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#" onclick="getNews()">Home</a></li>
+                    <li><a href="#" onclick="getNews('technology')">Technology</a></li>
+                    <li><a href="#" onclick="getNews('sports')">Sports</a></li>
+                    <li><a href="#" onclick="getNews('business')">Business</a></li>
+                    <li><a href="#" onclick="getNews('health')">Health</a></li>
+                </ul>
+            </nav>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search news...">
+                <button onclick="searchNews()">Search</button>
+            </div>
+        </header>
+        <section>
+            <div id="loader" class="loader"></div>
+            <div id="newsContainer" class="news-container"></div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
